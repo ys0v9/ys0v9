@@ -26,7 +26,7 @@
 
 ## Certification
 - TOPCIT Level 4
-- 프로그래밍 기능사
+- 프로그래밍기능사
 
 
 ## Open Source Contributions
