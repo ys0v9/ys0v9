@@ -24,6 +24,11 @@
 - **2026 데이터+AI 크리에이터캠프 대상** (부총리 겸 과학기술정보통신부 장관상) `2026.11`
 
 
+## Certification
+- TOPCIT Level 4
+- 프로그래밍 기능사
+
+
 ## Open Source Contributions
 
 - **testcontainers/testcontainers-java** · [하위 대기 전략의 타임아웃이 덮어써지는 오류 수정](https://github.com/testcontainers/testcontainers-java/pull/12101) `2026.10`
