@@ -13,6 +13,12 @@
   RAG 데이터 전처리 및 구조화 자동화 파이프라인 구축  
   `2026.01. ~ 2026.02.`
 
+## Skills
+- Python (PyTorch, TensorFlow, scikit-learn, LangChain, FastAPI)
+- Spring Boot (Java, Kotlin)
+- Docker, AWS
+- OpenAI Codex
+
 
 ## Awards
 
