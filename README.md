@@ -16,7 +16,7 @@
 ## Skills
 - Python (PyTorch, TensorFlow, scikit-learn, LangChain, FastAPI)
 - Spring Boot (Java, Kotlin)
-- Docker, AWS
+- MySQL, PostgreSQL, Docker, AWS
 - OpenAI Codex
 
 
